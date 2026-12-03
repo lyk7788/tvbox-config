@@ -1,0 +1,36 @@
+{
+  "name": "公开采集站·安卓兼容版",
+  "note": "由 TVBox Desktop 内置源转写为标准 TVBox 配置。2026-12-03 逐条实测：非凡资源、广速资源 的列表、搜索与直链播放可用；原内置源里的量子、电影天堂、素博三站当前连不通，未收录。",
+  "sites": [
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 3,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": true,
+      "quickSearch": true,
+      "filterable": true,
+      "playerType": 1
+    },
+    {
+      "key": "guangsu",
+      "name": "广速资源",
+      "type": 3,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": true,
+      "quickSearch": true,
+      "filterable": true,
+      "playerType": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "公开直播源·IPv4",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "playerType": 1
+    }
+  ],
+  "parses": [],
+  "flags": []
+}
